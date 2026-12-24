@@ -1,0 +1,58 @@
+{
+  "title": "Bad Apple!!",
+  "fps": 30,
+  "frames": 6572,
+  "seconds": 219.067,
+  "sets": {
+    "bits-480x360": {
+      "kind": "pixels",
+      "width": 480,
+      "height": 360,
+      "bits_per_pixel": 1,
+      "frame_bytes": 21600
+    },
+    "bits-160x120": {
+      "kind": "pixels",
+      "width": 160,
+      "height": 120,
+      "bits_per_pixel": 1,
+      "frame_bytes": 2400
+    },
+    "bits-128x64": {
+      "kind": "pixels",
+      "width": 128,
+      "height": 64,
+      "bits_per_pixel": 1,
+      "frame_bytes": 1024
+    },
+    "bits-64x48": {
+      "kind": "pixels",
+      "width": 64,
+      "height": 48,
+      "bits_per_pixel": 1,
+      "frame_bytes": 384
+    },
+    "gray-160x120": {
+      "kind": "pixels",
+      "width": 160,
+      "height": 120,
+      "bits_per_pixel": 4,
+      "frame_bytes": 9600
+    },
+    "ascii-80x30": {
+      "kind": "text",
+      "width": 80,
+      "height": 30
+    },
+    "ascii-160x60": {
+      "kind": "text",
+      "width": 160,
+      "height": 60
+    },
+    "braille-80x30": {
+      "kind": "text",
+      "width": 80,
+      "height": 30
+    }
+  }
+}
